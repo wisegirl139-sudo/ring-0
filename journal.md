@@ -70,6 +70,7 @@ for battery level theres a divider, R8 + R9 are both 1M so it halves the battery
 5 LEDs, each on its own GPIO with a 2.2k resistor. at 3V thats only 0.5mA each so theyre gonna be dim but good for battery. if theyre too dim ill just swap the resistors for smaller ones but for rn its ok.
 
 (also i accidentally deleted a load of labels(the sizing) on the LED section and couldnt undo it :( so theres a little note on the schematic about it lmao, **update: it forced me to add the diode numbering at a min**)
+![alt text](images/led.png)
 
 for programming theres a 5 pin SWD pad footprint
 
