@@ -72,7 +72,6 @@ for battery level theres a divider, R8 + R9 are both 1M so it halves the battery
 (also i accidentally deleted a load of labels(the sizing) on the LED section and couldnt undo it :( so theres a little note on the schematic about it lmao, **update: it forced me to add the diode numbering at a min**)
 
 for programming theres a 5 pin SWD pad footprint
-![alt text](image.png)
 
 **Total time spent: 17 mins**
 
