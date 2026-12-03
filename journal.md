@@ -1,3 +1,4 @@
+*quick note: this whole project was lowk speed run bc it was amidst my exam season , but i cant resist schmatics*
 # (all in a day so not really dates) p1: Planning the ring and picking parts
 
 okay so starting off i did a strong little ali express +what tf acc is this project research spree, and came up with a main list of stuff id need and added it to the page :thumbs-up:
@@ -84,3 +85,5 @@ last thing, i put everything in labeled boxes (mc + clock, touch, battery circui
 ![alt text](images/fixed.png)
 
 **Total time spent: 15 mins**
+
+***Total time spent overall:2 hours 19 mins (3 hrs 19 mins if research included)***
